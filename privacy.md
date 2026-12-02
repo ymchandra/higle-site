@@ -32,4 +32,6 @@ The app is general-audience and collects no personal data from anyone, including
 Updates to this policy will be posted on this page with a new date.
 
 ## Contact
-Questions or content takedown requests: open an issue at <https://github.com/ymchandra/higle-site/issues>.
+Higle Team - <dev@ymchandra.in>
+
+For questions, privacy requests or content takedown requests, email us.
