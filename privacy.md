@@ -18,7 +18,6 @@ Higle ("the app") shows "On This Day" history events and fun facts. It has no ac
 To work, the app contacts third-party services, which can see standard request metadata such as your IP address and device user-agent, under their own policies:
 - **jsDelivr / GitHub** - to download public daily history files.
 - **Wikimedia (Wikipedia / Wikimedia Commons)** - to load event images.
-- **Google Fonts** - to download typefaces.
 
 No personal data is sent to these services by the app beyond what a normal web request contains.
 
